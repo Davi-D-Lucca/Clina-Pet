@@ -1,0 +1,11 @@
+﻿namespace ClinaPet.Enums
+{
+    public class CategoriaServico
+    {
+        Consulta = 1,
+        Exame = 2,
+        Vacina = 3,
+        BanhoETosa = 4,
+        Procedimento = 5
+    }
+}

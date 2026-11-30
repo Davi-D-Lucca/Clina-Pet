@@ -1,0 +1,6 @@
+@ClinaPet_HostAddress = http://localhost:5078
+
+GET {{ClinaPet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
