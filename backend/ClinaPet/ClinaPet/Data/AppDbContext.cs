@@ -1,4 +1,4 @@
-﻿using ClinaPet.Model;
+﻿using Model;
 using Microsoft.EntityFrameworkCore;
 
 namespace ClinaPet.Data
@@ -11,6 +11,7 @@ namespace ClinaPet.Data
         }
         public DbSet<Animal> Animal { get; set; }
         public DbSet<Dono> Dono { get; set; }
-        public DbSet<Servicos> Servicos { get; set; }
+        public DbSet<Servico> Servicos { get; set; }
+        public DbSet<Agendamento> Agendamento { get; set; }
     }
 }

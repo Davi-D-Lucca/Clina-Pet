@@ -1,9 +1,9 @@
-﻿using ClinaPet.Enums;
+﻿using Enums;
 using System.ComponentModel.DataAnnotations;
 
-namespace ClinaPet.Model
+namespace Model
 {
-    public class Servicos
+    public class Servico
     {
         [Key]
         public int Id { get; set; }
