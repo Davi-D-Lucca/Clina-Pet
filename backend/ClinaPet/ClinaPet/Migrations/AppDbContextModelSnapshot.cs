@@ -39,6 +39,9 @@ namespace ClinaPet.Migrations
                     b.Property<int>("DonoAnimalId")
                         .HasColumnType("integer");
 
+                    b.Property<int>("EstadoAgendamento")
+                        .HasColumnType("integer");
+
                     b.Property<int>("IdDono")
                         .HasColumnType("integer");
 

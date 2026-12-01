@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using Enums;
+using System.ComponentModel.DataAnnotations;
 
 namespace ClinaPet.Model
 {
@@ -13,5 +14,6 @@ namespace ClinaPet.Model
         public int IdServico { get; set; }
         public Dono DonoAnimal { get; set; } = null!;
         public Servicos Servico { get; set; } = null!;
+        public EstadoAgendamento EstadoAgendamento { get; set; }
     }
 }
