@@ -7,22 +7,23 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace ClinaPet.Migrations
 {
     /// <inheritdoc />
-    public partial class FirtMigration : Migration
+    public partial class Inicial : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
-                name: "Dono",
+                name: "Donos",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "integer", nullable: false)
                         .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
-                    Name = table.Column<string>(type: "text", nullable: false)
+                    Nome = table.Column<string>(type: "character varying(100)", maxLength: 100, nullable: false),
+                    Telefone = table.Column<string>(type: "character varying(20)", maxLength: 20, nullable: true)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Dono", x => x.Id);
+                    table.PrimaryKey("PK_Donos", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
@@ -31,9 +32,9 @@ namespace ClinaPet.Migrations
                 {
                     Id = table.Column<int>(type: "integer", nullable: false)
                         .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
-                    Nome = table.Column<string>(type: "text", nullable: false),
-                    Descricao = table.Column<string>(type: "text", nullable: false),
-                    Valor = table.Column<decimal>(type: "numeric", nullable: false),
+                    Nome = table.Column<string>(type: "character varying(100)", maxLength: 100, nullable: false),
+                    Descricao = table.Column<string>(type: "character varying(500)", maxLength: 500, nullable: false),
+                    Valor = table.Column<decimal>(type: "numeric(10,2)", precision: 10, scale: 2, nullable: false),
                     Categoria = table.Column<int>(type: "integer", nullable: false)
                 },
                 constraints: table =>
@@ -42,25 +43,25 @@ namespace ClinaPet.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "Animal",
+                name: "Animais",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "integer", nullable: false)
                         .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
-                    Name = table.Column<string>(type: "text", nullable: false),
-                    Raca = table.Column<string>(type: "text", nullable: false),
-                    DonoId = table.Column<int>(type: "integer", nullable: false),
-                    IdDono = table.Column<int>(type: "integer", nullable: false)
+                    Nome = table.Column<string>(type: "character varying(100)", maxLength: 100, nullable: false),
+                    Especie = table.Column<string>(type: "character varying(20)", maxLength: 20, nullable: false),
+                    Raca = table.Column<string>(type: "character varying(50)", maxLength: 50, nullable: true),
+                    DonoId = table.Column<int>(type: "integer", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Animal", x => x.Id);
+                    table.PrimaryKey("PK_Animais", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_Animal_Dono_DonoId",
+                        name: "FK_Animais_Donos_DonoId",
                         column: x => x.DonoId,
-                        principalTable: "Dono",
+                        principalTable: "Donos",
                         principalColumn: "Id",
-                        onDelete: ReferentialAction.Cascade);
+                        onDelete: ReferentialAction.Restrict);
                 });
 
             migrationBuilder.CreateTable(
@@ -69,35 +70,34 @@ namespace ClinaPet.Migrations
                 {
                     Id = table.Column<int>(type: "integer", nullable: false)
                         .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
-                    NomeFuncionario = table.Column<string>(type: "text", nullable: false),
-                    DataHoraAgendamento = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
-                    DataHoraFinalizar = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
-                    IdDono = table.Column<int>(type: "integer", nullable: false),
-                    IdServico = table.Column<int>(type: "integer", nullable: false),
-                    DonoAnimalId = table.Column<int>(type: "integer", nullable: false),
+                    DataHora = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
+                    EstadoAgendamento = table.Column<int>(type: "integer", nullable: false),
+                    Observacao = table.Column<string>(type: "character varying(500)", maxLength: 500, nullable: true),
+                    ValorCobrado = table.Column<decimal>(type: "numeric(10,2)", precision: 10, scale: 2, nullable: false),
+                    AnimalId = table.Column<int>(type: "integer", nullable: false),
                     ServicoId = table.Column<int>(type: "integer", nullable: false)
                 },
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Agendamento", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_Agendamento_Dono_DonoAnimalId",
-                        column: x => x.DonoAnimalId,
-                        principalTable: "Dono",
+                        name: "FK_Agendamento_Animais_AnimalId",
+                        column: x => x.AnimalId,
+                        principalTable: "Animais",
                         principalColumn: "Id",
-                        onDelete: ReferentialAction.Cascade);
+                        onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
                         name: "FK_Agendamento_Servicos_ServicoId",
                         column: x => x.ServicoId,
                         principalTable: "Servicos",
                         principalColumn: "Id",
-                        onDelete: ReferentialAction.Cascade);
+                        onDelete: ReferentialAction.Restrict);
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_Agendamento_DonoAnimalId",
+                name: "IX_Agendamento_AnimalId",
                 table: "Agendamento",
-                column: "DonoAnimalId");
+                column: "AnimalId");
 
             migrationBuilder.CreateIndex(
                 name: "IX_Agendamento_ServicoId",
@@ -105,8 +105,8 @@ namespace ClinaPet.Migrations
                 column: "ServicoId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Animal_DonoId",
-                table: "Animal",
+                name: "IX_Animais_DonoId",
+                table: "Animais",
                 column: "DonoId");
         }
 
@@ -117,13 +117,13 @@ namespace ClinaPet.Migrations
                 name: "Agendamento");
 
             migrationBuilder.DropTable(
-                name: "Animal");
+                name: "Animais");
 
             migrationBuilder.DropTable(
                 name: "Servicos");
 
             migrationBuilder.DropTable(
-                name: "Dono");
+                name: "Donos");
         }
     }
 }

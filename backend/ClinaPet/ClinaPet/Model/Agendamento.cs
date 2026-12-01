@@ -1,20 +1,24 @@
 ﻿using Enums;
+using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
+using System.Runtime.CompilerServices;
 
 namespace Model
 {
     public class Agendamento
     {
-        [Key]
         public int Id { get; set; }
-        public string NomeFuncionario { get; set; } = string.Empty;
-        public DateTime DataHoraAgendamento { get; set; }
-        public DateTime DataHoraFinalizar { get; set; }
-        public int IdDono { get; set; }
-        public int IdServico { get; set; }
-        public Dono DonoAnimal { get; set; } = null!;
+        public DateTime DataHora { get; set; }
+        public EstadoAgendamento EstadoAgendamento { get; set; } = EstadoAgendamento.Agendado;
+        [MaxLength(500)]
+        public string? Observacao { get; set; }
+        [Precision(10, 2)]
+        public decimal ValorCobrado { get; set; }
+
+        public int AnimalId { get; set; }
+        public Animal Animal { get; set; } = null!;
+
+        public int ServicoId { get; set; }
         public Servico Servico { get; set; } = null!;
-        public EstadoAgendamento EstadoAgendamento { get; set; }
-        public string Observacao { get; set; }
     }
 }

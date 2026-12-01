@@ -5,9 +5,11 @@ namespace Model
 {
     public class Dono
     {
-        [Key]
         public int Id { get; set; }
-        public string Name { get; set; } = string.Empty;
+        [MaxLength(100)]
+        public string Nome { get; set; } = string.Empty;
+        [MaxLength(20)]
+        public string? Telefone { get; set; }
         public List<Animal> Animais { get; set; } = new List<Animal>();
     }
 }

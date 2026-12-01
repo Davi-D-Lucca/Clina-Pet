@@ -1,4 +1,4 @@
-using ClinaPet.Data;
+using Data;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
