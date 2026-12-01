@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace ClinaPet.Model
+namespace Model
 {
     public class Animal
     {
@@ -8,7 +8,7 @@ namespace ClinaPet.Model
         public int Id { get; set; }
         public string Name { get; set; } = string.Empty;
         public string Raca { get; set; } = string.Empty;
-        public Dono Dono { get; set; } = new Dono();
+        public Dono? Dono { get; set; } 
         public int IdDono { get; set; }
     }
 }

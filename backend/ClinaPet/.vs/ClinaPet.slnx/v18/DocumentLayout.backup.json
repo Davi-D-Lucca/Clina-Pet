@@ -1,44 +1,7 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\model\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\model\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\enums\\estadoagendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\enums\\estadoagendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\model\\servicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\model\\servicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\enums\\categoriaservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\enums\\categoriaservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\model\\dono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\model\\dono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|d:\\git\\clina-pet\\backend\\clinapet\\clinapet\\model\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C44FDFB-0C59-3B58-75EB-5BD43C7840D3}|ClinaPet\\ClinaPet.csproj|solutionrelative:clinapet\\model\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "WorkspaceRootPath": "C:\\Users\\davidlucca\\Desktop\\Vs2026\\Clina-Pet\\backend\\ClinaPet\\",
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -46,135 +9,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 220,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EstadoAgendamento.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Enums\\EstadoAgendamento.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Enums\\EstadoAgendamento.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Enums\\EstadoAgendamento.cs",
-              "RelativeToolTip": "ClinaPet\\Enums\\EstadoAgendamento.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T23:11:55.319Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CategoriaServico.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Enums\\CategoriaServico.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Enums\\CategoriaServico.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Enums\\CategoriaServico.cs",
-              "RelativeToolTip": "ClinaPet\\Enums\\CategoriaServico.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T15:19:12.224Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Servicos.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Servicos.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Model\\Servicos.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Servicos.cs",
-              "RelativeToolTip": "ClinaPet\\Model\\Servicos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T15:18:40.306Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Dono.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Dono.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Model\\Dono.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Dono.cs",
-              "RelativeToolTip": "ClinaPet\\Model\\Dono.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T15:18:39.026Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Animal.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Animal.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Model\\Animal.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Animal.cs",
-              "RelativeToolTip": "ClinaPet\\Model\\Animal.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T15:18:37.436Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Agendamento.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Agendamento.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Model\\Agendamento.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Model\\Agendamento.cs",
-              "RelativeToolTip": "ClinaPet\\Model\\Agendamento.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T12:39:09.226Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Data\\AppDbContext.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "ClinaPet\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T00:14:36.62Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\appsettings.json",
-              "RelativeDocumentMoniker": "ClinaPet\\appsettings.json",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\appsettings.json",
-              "RelativeToolTip": "ClinaPet\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-04T00:13:36.119Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Program.cs",
-              "RelativeDocumentMoniker": "ClinaPet\\Program.cs",
-              "ToolTip": "D:\\Git\\Clina-Pet\\backend\\ClinaPet\\ClinaPet\\Program.cs",
-              "RelativeToolTip": "ClinaPet\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T00:13:34.041Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             }
           ]
         }

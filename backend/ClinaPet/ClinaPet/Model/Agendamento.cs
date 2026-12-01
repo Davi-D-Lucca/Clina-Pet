@@ -1,7 +1,7 @@
 ﻿using Enums;
 using System.ComponentModel.DataAnnotations;
 
-namespace ClinaPet.Model
+namespace Model
 {
     public class Agendamento
     {
@@ -13,7 +13,8 @@ namespace ClinaPet.Model
         public int IdDono { get; set; }
         public int IdServico { get; set; }
         public Dono DonoAnimal { get; set; } = null!;
-        public Servicos Servico { get; set; } = null!;
+        public Servico Servico { get; set; } = null!;
         public EstadoAgendamento EstadoAgendamento { get; set; }
+        public string Observacao { get; set; }
     }
 }

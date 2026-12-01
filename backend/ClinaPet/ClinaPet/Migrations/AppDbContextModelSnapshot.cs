@@ -22,7 +22,7 @@ namespace ClinaPet.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("ClinaPet.Model.Agendamento", b =>
+            modelBuilder.Entity("Model.Agendamento", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -52,6 +52,10 @@ namespace ClinaPet.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
+                    b.Property<string>("Observacao")
+                        .IsRequired()
+                        .HasColumnType("text");
+
                     b.Property<int>("ServicoId")
                         .HasColumnType("integer");
 
@@ -64,7 +68,7 @@ namespace ClinaPet.Migrations
                     b.ToTable("Agendamento");
                 });
 
-            modelBuilder.Entity("ClinaPet.Model.Animal", b =>
+            modelBuilder.Entity("Model.Animal", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -72,7 +76,7 @@ namespace ClinaPet.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("DonoId")
+                    b.Property<int?>("DonoId")
                         .HasColumnType("integer");
 
                     b.Property<int>("IdDono")
@@ -93,7 +97,7 @@ namespace ClinaPet.Migrations
                     b.ToTable("Animal");
                 });
 
-            modelBuilder.Entity("ClinaPet.Model.Dono", b =>
+            modelBuilder.Entity("Model.Dono", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -110,7 +114,7 @@ namespace ClinaPet.Migrations
                     b.ToTable("Dono");
                 });
 
-            modelBuilder.Entity("ClinaPet.Model.Servicos", b =>
+            modelBuilder.Entity("Model.Servico", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -137,15 +141,15 @@ namespace ClinaPet.Migrations
                     b.ToTable("Servicos");
                 });
 
-            modelBuilder.Entity("ClinaPet.Model.Agendamento", b =>
+            modelBuilder.Entity("Model.Agendamento", b =>
                 {
-                    b.HasOne("ClinaPet.Model.Dono", "DonoAnimal")
+                    b.HasOne("Model.Dono", "DonoAnimal")
                         .WithMany()
                         .HasForeignKey("DonoAnimalId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("ClinaPet.Model.Servicos", "Servico")
+                    b.HasOne("Model.Servico", "Servico")
                         .WithMany()
                         .HasForeignKey("ServicoId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -156,18 +160,16 @@ namespace ClinaPet.Migrations
                     b.Navigation("Servico");
                 });
 
-            modelBuilder.Entity("ClinaPet.Model.Animal", b =>
+            modelBuilder.Entity("Model.Animal", b =>
                 {
-                    b.HasOne("ClinaPet.Model.Dono", "Dono")
+                    b.HasOne("Model.Dono", "Dono")
                         .WithMany("Animais")
-                        .HasForeignKey("DonoId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("DonoId");
 
                     b.Navigation("Dono");
                 });
 
-            modelBuilder.Entity("ClinaPet.Model.Dono", b =>
+            modelBuilder.Entity("Model.Dono", b =>
                 {
                     b.Navigation("Animais");
                 });

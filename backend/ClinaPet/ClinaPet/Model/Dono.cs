@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.Reflection.Metadata.Ecma335;
 
-namespace ClinaPet.Model
+namespace Model
 {
     public class Dono
     {

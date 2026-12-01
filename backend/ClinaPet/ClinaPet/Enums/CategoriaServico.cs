@@ -1,4 +1,4 @@
-﻿namespace ClinaPet.Enums
+﻿namespace Enums
 {
     public enum CategoriaServico
     {
