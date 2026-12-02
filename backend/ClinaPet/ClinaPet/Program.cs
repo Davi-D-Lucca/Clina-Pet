@@ -18,7 +18,7 @@ var app = builder.Build();
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwaggerUI(options => options.SwaggerEndpoint("/openapi/v1.json", "ToRead v1"));
+    app.UseSwaggerUI(options => options.SwaggerEndpoint("/openapi/v1.json", "ClinaPet v1"));
     app.MapOpenApi();
 }
 

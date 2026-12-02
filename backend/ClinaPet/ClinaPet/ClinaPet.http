@@ -1,14 +1,6 @@
 @host = http://localhost:5078
 
-GET {{host}}/weatherforecast/
-Accept: application/json
-
-###
-
-### Listar donos (espera 200 e [] vazio)
-GET {{host}}/api/donos
-
-### Cadastrar (espera 201)
+### ✅ Cadastrar dono (espera 201)
 POST {{host}}/api/donos
 Content-Type: application/json
 
@@ -17,7 +9,16 @@ Content-Type: application/json
   "telefone": "14999990000"
 }
 
-### Cadastrar sem nome (espera 400)
+### ✅ Listar donos (espera 200)
+GET {{host}}/api/donos?pagina=1&tamanho=10
+
+### ✅ Buscar por id (espera 200)
+GET {{host}}/api/donos/1
+
+### ❌ Buscar id inexistente (espera 404)
+GET {{host}}/api/donos/9999
+
+### ❌ Cadastrar sem nome (espera 400)
 POST {{host}}/api/donos
 Content-Type: application/json
 
@@ -25,15 +26,7 @@ Content-Type: application/json
   "nome": ""
 }
 
-### Buscar (espera 200)
-GET {{host}}/api/donos/1
-
-### Buscar inexistente (espera 404)
-GET {{host}}/api/donos/9999
-
-
-
-### Atualizar (espera 204)
+### ✅ Atualizar (espera 204)
 PUT {{host}}/api/donos/1
 Content-Type: application/json
 
@@ -42,10 +35,5 @@ Content-Type: application/json
   "telefone": "14988887777"
 }
 
-### Atualizar inexistente (espera 404)
-PUT {{host}}/api/donos/9999
-Content-Type: application/json
-
-{
-  "nome": "Ninguém"
-}
+### ✅ Excluir (espera 204 — ou 409 se tiver animal)
+DELETE {{host}}/api/donos/1
