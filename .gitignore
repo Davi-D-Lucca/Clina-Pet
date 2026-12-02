@@ -125,3 +125,7 @@ wwwroot/lib/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Anotações pessoais
+ROADMAP.md
+PASSO_A_PASSO.md
