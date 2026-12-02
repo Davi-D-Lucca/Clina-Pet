@@ -1,6 +1,51 @@
-@ClinaPet_HostAddress = http://localhost:5078
+@host = http://localhost:5078
 
-GET {{ClinaPet_HostAddress}}/weatherforecast/
+GET {{host}}/weatherforecast/
 Accept: application/json
 
 ###
+
+### Listar donos (espera 200 e [] vazio)
+GET {{host}}/api/donos
+
+### Cadastrar (espera 201)
+POST {{host}}/api/donos
+Content-Type: application/json
+
+{
+  "nome": "Maria Silva",
+  "telefone": "14999990000"
+}
+
+### Cadastrar sem nome (espera 400)
+POST {{host}}/api/donos
+Content-Type: application/json
+
+{
+  "nome": ""
+}
+
+### Buscar (espera 200)
+GET {{host}}/api/donos/1
+
+### Buscar inexistente (espera 404)
+GET {{host}}/api/donos/9999
+
+
+
+### Atualizar (espera 204)
+PUT {{host}}/api/donos/1
+Content-Type: application/json
+
+{
+  "nome": "Maria Silva Souza",
+  "telefone": "14988887777"
+}
+
+### Atualizar inexistente (espera 404)
+PUT {{host}}/api/donos/9999
+Content-Type: application/json
+
+{
+  "nome": "Ninguém"
+}
